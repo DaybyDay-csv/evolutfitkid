@@ -128,6 +128,19 @@ export const PACKAGES = [
   },
 ];
 
+// Datos legales del titular de la web (aviso legal, privacidad, etc.)
+// ⚠️ Confirmar CIF y domicilio fiscal reales con el cliente (FKJump SL / Belén)
+export const LEGAL = {
+  titular: "FKJump S.L.",
+  cif: "[CIF pendiente de confirmar]",
+  domicilio: "Calle Batres 10B, Ventorro del Cano (Madrid)",
+  email: "Info@evolutfitkid.com",
+  emailLink: "mailto:Info@evolutfitkid.com",
+  telefono: "+34 644 39 26 28",
+  web: "www.evolutfitkid.com",
+  fechaActualizacion: "25 de noviembre de 2026",
+};
+
 export const SEO = {
   title: "Evolut FitKid | Escuela y Club de FitKid en Madrid",
   description: "Evolut FitKid: escuela y club de FitKid en Madrid. Clases de acrobacia, danza y competición para niñas, jóvenes y adultos en Ventorro del Cano (Boadilla/Pozuelo). Clase de prueba gratuita.",

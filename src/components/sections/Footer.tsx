@@ -40,12 +40,16 @@ export const Footer = () => {
           <p className="text-xs text-muted-foreground">
             © {currentYear} Evolut FitKid. Todos los derechos reservados.
           </p>
-          <p className="text-xs text-muted-foreground mt-2">
-            <a href="#" className="hover:text-primary transition-colors">Aviso Legal</a>
+          <p className="text-xs text-muted-foreground mt-2 leading-6">
+            <a href="/aviso-legal" className="hover:text-primary transition-colors">Aviso Legal</a>
             {" · "}
-            <a href="#" className="hover:text-primary transition-colors">Política de Privacidad</a>
+            <a href="/politica-de-privacidad" className="hover:text-primary transition-colors">Política de Privacidad</a>
             {" · "}
-            <a href="#" className="hover:text-primary transition-colors">Cookies</a>
+            <a href="/condiciones-de-servicio" className="hover:text-primary transition-colors">Condiciones de Servicio</a>
+            {" · "}
+            <a href="/politica-de-cookies" className="hover:text-primary transition-colors">Cookies</a>
+            {" · "}
+            <a href="/eliminar-datos" className="hover:text-primary transition-colors">Eliminar datos</a>
           </p>
         </div>
       </div>
