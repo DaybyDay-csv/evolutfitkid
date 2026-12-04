@@ -27,7 +27,7 @@ export const PackagesSection = () => {
   const activePackage = PACKAGES.find((pkg) => pkg.id === activeTab)!;
 
   return (
-    <section className="relative section-padding">
+    <section id="paquetes" className="relative section-padding scroll-mt-28">
       <div className="container max-w-7xl mx-auto">
         {/* Section header */}
         <motion.div

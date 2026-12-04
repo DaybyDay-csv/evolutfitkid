@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { MapPin, ExternalLink, Car, Clock } from "lucide-react";
 import { CONTACT } from "@/lib/siteConfig";
 export const LocationSection = () => {
-  return <section className="relative section-padding bg-card/30">
+  return <section id="ubicacion" className="relative section-padding bg-card/30 scroll-mt-28">
       <div className="container max-w-5xl mx-auto">
         {/* Section header */}
         <motion.div initial={{
@@ -62,6 +62,13 @@ export const LocationSection = () => {
               <div>
                 <h3 className="text-lg font-semibold text-foreground mb-1">Ubicación</h3>
                 <p className="text-muted-foreground">{CONTACT.address}</p>
+                <p className="text-muted-foreground mt-2 text-sm">
+                  En el corredor entre <strong className="text-foreground/90">Boadilla del Monte</strong> y <strong className="text-foreground/90">Pozuelo de Alarcón</strong> (Madrid).
+                  Vienen familias de Alcorcón, Majadahonda y Villaviciosa de Odón.
+                </p>
+                <p className="text-muted-foreground mt-1 text-sm">
+                  Teléfono y WhatsApp: <a href={CONTACT.phoneLink} className="text-primary">{CONTACT.whatsappNumber}</a>
+                </p>
               </div>
             </div>
 

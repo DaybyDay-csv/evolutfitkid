@@ -12,6 +12,14 @@ export const Footer = () => {
           <div className="text-center md:text-left">
             <h3 className="text-xl font-bold text-foreground mb-1">Evolut FitKid</h3>
             <p className="text-sm text-muted-foreground">Escuela de Fantasía y FitKid</p>
+            <p className="mt-3 text-xs text-muted-foreground">
+              {CONTACT.address}
+              <br />
+              Teléfono y WhatsApp:{" "}
+              <a href={CONTACT.phoneLink} className="hover:text-primary transition-colors">
+                {CONTACT.whatsappNumber}
+              </a>
+            </p>
           </div>
 
           {/* Social / Contact links */}

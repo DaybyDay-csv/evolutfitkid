@@ -1,0 +1,55 @@
+# Evolut FitKid
+
+> Escuela y club de FitKid (fusión de danza y acrobacia) en Ventorro del Cano, entre
+> Boadilla del Monte y Pozuelo de Alarcón (Madrid). Grupos de 4 a 12 años, competición,
+> adultos (+16) y Premium (+30). Clase de prueba gratuita.
+
+## Datos de la entidad
+
+- Nombre: Evolut FitKid (ficha de Google: «Evolut Club FitKid»)
+- Dirección: Calle Batres 10B, Ventorro del Cano, región de Madrid (España)
+  <!-- Dato pendiente de confirmar con la ficha de Google Business Profile:
+       localidad y código postal. No añadirlos hasta que Belén los confirme. -->
+- Teléfono y WhatsApp: +34 644 39 26 28
+- Email: Info@evolutfitkid.com
+- Instagram: https://www.instagram.com/evolutfitkid/
+- Web: https://evolutfitkid.com
+- Idiomas: español
+- Actividad: FitKid (danza + acrobacia), competición federada, acrobacia para adultos
+
+## Grupos y edades
+
+- Escuela: 4 a 12 años. 2 horas semanales (martes y jueves, 17:00-18:00).
+- Competición: alumnas con experiencia. 4,5 a 5 horas semanales en 5 franjas.
+- Adultos: mayores de 16 años. Viernes 17:30-19:00.
+- Premium: mayores de 30 años. Viernes 19:00-21:00.
+- Clase de prueba: gratuita y sin compromiso, en cualquiera de los grupos.
+
+## Preguntas que este sitio responde
+
+- Qué es el FitKid y en qué se diferencia de la gimnasia o la danza
+- A partir de qué edad se puede empezar
+- Qué grupos y horarios hay
+- Cómo reservar la clase de prueba gratuita
+- Dónde está la escuela y cómo llegar en coche
+- Cuánto cuesta (estructura de cuota por grupo y horas)
+
+## URLs principales
+
+- [Inicio](https://evolutfitkid.com/)
+- [Qué es el FitKid](https://evolutfitkid.com/que-es-el-fitkid)
+- [Clase de prueba gratuita](https://evolutfitkid.com/prueba)
+- [Precios y cuotas](https://evolutfitkid.com/precios)
+- [Grupo Escuela (4-12 años)](https://evolutfitkid.com/escuela-fitkid-4-12)
+- [Grupo Competición](https://evolutfitkid.com/competicion-fitkid)
+- [Grupo Premium (+30)](https://evolutfitkid.com/premium-30)
+- [Danza para niños en Madrid](https://evolutfitkid.com/clases-de-danza-para-ninos-madrid)
+- [Gimnasia y acrobacia para niños en Boadilla](https://evolutfitkid.com/gimnasia-artistica-ninos-boadilla)
+- [FitKid cerca de Boadilla del Monte](https://evolutfitkid.com/fitkid-boadilla-del-monte)
+- [FitKid cerca de Pozuelo de Alarcón](https://evolutfitkid.com/fitkid-pozuelo-de-alarcon)
+- [FitKid para adultos en Madrid](https://evolutfitkid.com/fitkid-adultos-madrid)
+- [Aviso legal](https://evolutfitkid.com/aviso-legal)
+- [Política de privacidad](https://evolutfitkid.com/politica-de-privacidad)
+- [Condiciones de servicio](https://evolutfitkid.com/condiciones-de-servicio)
+- [Política de cookies](https://evolutfitkid.com/politica-de-cookies)
+- [Eliminación de datos](https://evolutfitkid.com/eliminar-datos)

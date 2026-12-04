@@ -42,29 +42,45 @@ import video3 from "@/assets/gallery/video-3.mp4";
 import video4 from "@/assets/gallery/video-4.mp4";
 import video5 from "@/assets/gallery/video-5.mp4";
 
+// Import video posters (frame extraído de cada clip para no descargar el vídeo al cargar)
+import poster1 from "@/assets/gallery/poster-1.jpg";
+import poster2 from "@/assets/gallery/poster-2.jpg";
+import poster3 from "@/assets/gallery/poster-3.jpg";
+import poster4 from "@/assets/gallery/poster-4.jpg";
+import poster5 from "@/assets/gallery/poster-5.jpg";
+
 // Ordered: most eye-catching first (acrobatics, trophies, team)
 const photos = [
-  photo17, // acrobacia rojo - pirueta
-  photo21, // niñas con medallas y trofeo
-  photo10, // Belén con diploma en podio
-  photo16, // foto equipo con bandera Evolut
-  photo11, // equipo abrazándose en podio
-  photo19, // acrobacia rojo - pose
-  photo9,  // podio con trajes coloridos
-  photo18, // acrobacia rojo - suelo
-  photo5,  // ceremonia podio
-  photo22, // grupo premium adultos
-  photo8,  // niña haciendo split
-  photo15, // felicitación entre equipos
-  photo6,  // niñas en fila
-  photo20, // entrega diploma con niñas
-  photo14, // Belén con niña en brazos
-  photo7,  // abrazo en competición
-  photo12, // equipo aplaudiendo
-  photo13, // entrega medalla
-  photo1, photo2, photo3, photo4,
+  { src: photo17, alt: "Alumna de Evolut FitKid ejecutando una pirueta con traje rojo de competición" },
+  { src: photo21, alt: "Niñas del equipo de competición de Evolut FitKid con sus medallas y trofeo" },
+  { src: photo10, alt: "Belén, entrenadora de Evolut FitKid, recibiendo un diploma en el podio" },
+  { src: photo16, alt: "Equipo de Evolut FitKid posando con la bandera del club" },
+  { src: photo11, alt: "El equipo de Evolut FitKid abrazándose en el podio" },
+  { src: photo19, alt: "Alumna de Evolut FitKid en pose acrobática con traje rojo" },
+  { src: photo9, alt: "Alumnas de Evolut FitKid en el podio con los trajes de competición" },
+  { src: photo18, alt: "Ejercicio de acrobacia en el suelo durante un entrenamiento de Evolut FitKid" },
+  { src: photo5, alt: "Ceremonia de podio del equipo de Evolut FitKid" },
+  { src: photo22, alt: "Grupo Premium de adultos de Evolut FitKid" },
+  { src: photo8, alt: "Niña practicando flexibilidad con un split en la clase de FitKid" },
+  { src: photo15, alt: "Felicitación entre equipos tras una competición de FitKid" },
+  { src: photo6, alt: "Niñas del grupo Escuela de Evolut FitKid en fila" },
+  { src: photo20, alt: "Entrega de diploma a las niñas de Evolut FitKid" },
+  { src: photo14, alt: "Belén, entrenadora de Evolut FitKid, con una alumna en brazos" },
+  { src: photo7, alt: "Abrazo del equipo de Evolut FitKid tras competir" },
+  { src: photo12, alt: "Equipo de Evolut FitKid aplaudiendo a sus compañeras" },
+  { src: photo13, alt: "Entrega de medalla a una alumna de Evolut FitKid" },
+  { src: photo1, alt: "Clase de FitKid en Ventorro del Cano, Madrid" },
+  { src: photo2, alt: "Alumnas de Evolut FitKid durante una sesión de entrenamiento" },
+  { src: photo3, alt: "Trabajo de flexibilidad y fuerza en la escuela de FitKid" },
+  { src: photo4, alt: "Alumna de Evolut FitKid practicando acrobacia en clase" },
 ];
-const videos = [video1, video2, video3, video4, video5];
+const videos = [
+  { src: video1, poster: poster1 },
+  { src: video2, poster: poster2 },
+  { src: video3, poster: poster3 },
+  { src: video4, poster: poster4 },
+  { src: video5, poster: poster5 },
+];
 
 const PhotoWithSkeleton = ({ src, alt }: { src: string; alt: string }) => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -89,7 +105,7 @@ const PhotoWithSkeleton = ({ src, alt }: { src: string; alt: string }) => {
   );
 };
 
-const VideoWithSkeleton = ({ src }: { src: string }) => {
+const VideoWithSkeleton = ({ src, poster }: { src: string; poster: string }) => {
   const [isLoaded, setIsLoaded] = useState(false);
 
   return (
@@ -107,12 +123,13 @@ const VideoWithSkeleton = ({ src }: { src: string }) => {
       )}
       <video
         src={src}
+        poster={poster}
         className={cn(
           "w-full h-full object-cover transition-opacity duration-300",
           isLoaded ? "opacity-100" : "opacity-0"
         )}
         controls
-        preload="metadata"
+        preload="none"
         playsInline
         muted
         onLoadedData={() => setIsLoaded(true)}
@@ -123,7 +140,7 @@ const VideoWithSkeleton = ({ src }: { src: string }) => {
 
 export const GallerySection = () => {
   return (
-    <section className="relative section-padding bg-card/30">
+    <section id="galeria" className="relative section-padding bg-card/30 scroll-mt-28">
       <div className="container max-w-6xl mx-auto">
         {/* Header */}
         <motion.div
@@ -159,8 +176,8 @@ export const GallerySection = () => {
               {photos.map((photo, i) => (
                 <CarouselItem key={i} className="pl-4 basis-1/2 md:basis-1/3 lg:basis-1/4">
                   <PhotoWithSkeleton 
-                    src={photo} 
-                    alt={`Evolut FitKid - Foto ${i + 1}`} 
+                    src={photo.src} 
+                    alt={photo.alt} 
                   />
                 </CarouselItem>
               ))}
@@ -188,7 +205,7 @@ export const GallerySection = () => {
             <CarouselContent className="-ml-4">
               {videos.map((video, i) => (
                 <CarouselItem key={i} className="pl-4 basis-full sm:basis-1/2 lg:basis-1/3">
-                  <VideoWithSkeleton src={video} />
+                  <VideoWithSkeleton src={video.src} poster={video.poster} />
                 </CarouselItem>
               ))}
             </CarouselContent>

@@ -6,6 +6,7 @@ import { BelenSection } from "@/components/sections/BelenSection";
 import { GallerySection } from "@/components/sections/GallerySection";
 import { ScheduleSection } from "@/components/sections/ScheduleSection";
 import { PackagesSection } from "@/components/sections/PackagesSection";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { LocationSection } from "@/components/sections/LocationSection";
 import { FinalCTASection } from "@/components/sections/FinalCTASection";
 import { Footer } from "@/components/sections/Footer";
@@ -75,6 +76,9 @@ const Index = () => {
 
         {/* Packages */}
         <PackagesSection />
+
+        {/* FAQ visible (contenido enlazado con el FAQPage del JSON-LD) */}
+        <FaqSection />
 
         {/* Location */}
         <LocationSection />

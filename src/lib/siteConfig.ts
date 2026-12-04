@@ -137,7 +137,7 @@ export const LEGAL = {
   email: "Info@evolutfitkid.com",
   emailLink: "mailto:Info@evolutfitkid.com",
   telefono: "+34 644 39 26 28",
-  web: "www.evolutfitkid.com",
+  web: "evolutfitkid.com",
   fechaActualizacion: "25 de noviembre de 2026",
 };
 
@@ -156,7 +156,7 @@ export const CONTENT = {
   },
   whatIsFitkid: {
     title: "¿QUÉ ES EL FITKID?",
-    subtitle: "El FitKid es la fusión perfecta entre danza y acrobacia que se integran para formar bailarines completos y versátiles. Exige compromiso, esfuerzo y trabajo en equipo pero al mismo tiempo es un arte que permite expresar y crear sin límites.",
+    subtitle: "El FitKid es una disciplina que combina danza y acrobacia: técnica de baile, flexibilidad, fuerza y elementos acrobáticos en una misma coreografía. En Evolut FitKid, escuela y club en Ventorro del Cano (entre Boadilla del Monte y Pozuelo de Alarcón, Madrid), se practica desde los 4 años en cuatro grupos: Escuela (4-12), Competición, Adultos (+16) y Premium (+30).",
     objectives: [
       { title: "Versatilidad", description: "Bailarines completos en múltiples disciplinas" },
       { title: "Acrobacia", description: "Fusión de danza y elementos acrobáticos" },
