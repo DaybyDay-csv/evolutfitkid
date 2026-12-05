@@ -60,4 +60,11 @@ describe("postbuild: prerender por ruta", () => {
     expect(html).toContain('og:image" content="https://evolutfitkid.com/og-image.jpg"');
     expect(existsSync(join(DIST, "og-image.jpg"))).toBe(true);
   });
+
+  it("las imágenes del prerender usan los assets hasheados del build", () => {
+    const html = read("index.html");
+    const urls = html.match(/\/(?:src\/)?assets\/[a-zA-Z0-9._-]+\.(?:jpg|png)/g) ?? [];
+    const unhashed = urls.filter((u) => !/-[A-Za-z0-9_-]{8,}\.(jpg|png)$/.test(u));
+    expect(unhashed).toEqual([]);
+  });
 });

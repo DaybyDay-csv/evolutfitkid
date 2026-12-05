@@ -23,10 +23,20 @@ try {
   console.warn("Sin .vite/manifest.json; las imágenes del SSR conservarán su ruta de origen.");
 }
 
+// Índice por nombre de archivo: hero-class-1.jpg -> assets/hero-class-1-HASH.jpg
+const assetByName = new Map();
+for (const [key, entry] of Object.entries(manifest)) {
+  if (key.startsWith("src/assets/") && entry.file) {
+    assetByName.set(key.split("/").pop(), entry.file);
+  }
+}
+
+// El SSR de Vite emite dos formas no hasheadas: /src/assets/x.jpg y /assets/x.jpg.
+// Ambas 404 en producción: se reescriben al nombre hasheado del build.
 function mapAssets(html) {
-  return html.replace(/\/src\/assets\/([^"'()\s]+\.(?:png|jpe?g|webp|svg|mp4))/g, (match, rel) => {
-    const entry = manifest[`src/assets/${rel}`];
-    return entry ? `/${entry.file}` : match;
+  return html.replace(/\/(?:src\/)?assets\/([^"'()\s]+\.(?:png|jpe?g|webp|svg|mp4))/g, (match, rel) => {
+    const file = assetByName.get(rel.split("/").pop());
+    return file ? `/${file}` : match;
   });
 }
 
