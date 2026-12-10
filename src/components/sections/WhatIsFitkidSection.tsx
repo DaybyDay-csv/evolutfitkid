@@ -120,6 +120,12 @@ export const WhatIsFitkidSection = () => {
       }} className="text-center text-muted-foreground mt-10 text-base">
           La actividad más completa para niñas, niños y adultos que buscan diversión y desarrollo integral
         </motion.p>
+
+        <p className="text-center mt-6">
+          <a href="/que-es-el-fitkid" className="text-sm text-primary underline underline-offset-4 hover:text-primary/80 transition-colors">
+            Saber más sobre qué es el FitKid y en qué se diferencia de la danza y la gimnasia
+          </a>
+        </p>
       </div>
     </section>;
 };

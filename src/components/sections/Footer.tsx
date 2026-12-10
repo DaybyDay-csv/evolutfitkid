@@ -43,6 +43,33 @@ export const Footer = () => {
           </div>
         </div>
 
+        {/* Explorar: enlazado interno a las landings (SEO) */}
+        <div className="mt-10 pt-6 border-t border-border/20 text-center">
+          <p className="text-xs text-muted-foreground leading-7">
+            <a href="/que-es-el-fitkid" className="hover:text-primary transition-colors">Qué es el FitKid</a>
+            {" · "}
+            <a href="/prueba" className="hover:text-primary transition-colors">Clase de prueba gratuita</a>
+            {" · "}
+            <a href="/precios" className="hover:text-primary transition-colors">Precios</a>
+            {" · "}
+            <a href="/escuela-fitkid-4-12" className="hover:text-primary transition-colors">Escuela 4-12</a>
+            {" · "}
+            <a href="/competicion-fitkid" className="hover:text-primary transition-colors">Competición</a>
+            {" · "}
+            <a href="/premium-30" className="hover:text-primary transition-colors">Premium +30</a>
+            {" · "}
+            <a href="/fitkid-adultos-madrid" className="hover:text-primary transition-colors">Adultos</a>
+            {" · "}
+            <a href="/clases-de-danza-para-ninos-madrid" className="hover:text-primary transition-colors">Danza niños Madrid</a>
+            {" · "}
+            <a href="/gimnasia-artistica-ninos-boadilla" className="hover:text-primary transition-colors">Gimnasia Boadilla</a>
+            {" · "}
+            <a href="/fitkid-boadilla-del-monte" className="hover:text-primary transition-colors">Boadilla del Monte</a>
+            {" · "}
+            <a href="/fitkid-pozuelo-de-alarcon" className="hover:text-primary transition-colors">Pozuelo de Alarcón</a>
+          </p>
+        </div>
+
         {/* Legal */}
         <div className="mt-10 pt-6 border-t border-border/20 text-center">
           <p className="text-xs text-muted-foreground">

@@ -2,6 +2,16 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MessageCircle, Check, Gift, Sparkles, Trophy, Users, Crown } from "lucide-react";
 import { PACKAGES, getWhatsAppLink } from "@/lib/siteConfig";
+import { Link } from "react-router-dom";
+
+// Cada paquete enlaza a su landing de detalle (enlazado interno SEO).
+const packageRoutes: Record<string, string> = {
+  prueba: "/prueba",
+  escuela: "/escuela-fitkid-4-12",
+  competicion: "/competicion-fitkid",
+  adultos: "/fitkid-adultos-madrid",
+  premium: "/premium-30",
+};
 
 type PackageId = "prueba" | "escuela" | "competicion" | "adultos" | "premium";
 
@@ -135,6 +145,13 @@ export const PackagesSection = () => {
                 <MessageCircle className="w-4 h-4" />
                 Quiero info
               </a>
+
+              <Link
+                to={packageRoutes[activePackage.id]}
+                className="mt-3 block text-center text-sm text-muted-foreground hover:text-primary transition-colors underline underline-offset-4"
+              >
+                Ver el grupo {activePackage.name.toLowerCase()}
+              </Link>
             </motion.div>
           </AnimatePresence>
         </div>
@@ -203,6 +220,13 @@ export const PackagesSection = () => {
                 <MessageCircle className="w-4 h-4" />
                 Quiero info
               </a>
+
+              <Link
+                to={packageRoutes[pkg.id]}
+                className="mt-3 block text-center text-sm text-muted-foreground hover:text-primary transition-colors underline underline-offset-4"
+              >
+                Ver el grupo {pkg.name.toLowerCase()}
+              </Link>
             </motion.div>
           ))}
         </div>
